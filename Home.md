@@ -1,1 +1,5 @@
-This is an ORM project, capable to create c# or vb plain old objects.  with a code generator
+# Code Generation
+## Preparing your database
+## Prepare xml generation file
+## Run code generation
+## Run unit Tests
