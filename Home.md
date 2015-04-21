@@ -1,5 +1,5 @@
-# Code Generation
-## Preparing your database
-## Prepare xml generation file
-## Run code generation
-## Run unit Tests
+## Code Generation
+### Preparing your database
+### Prepare xml generation file
+### Run code generation
+### Run unit Tests
