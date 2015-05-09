@@ -17,5 +17,13 @@ The next step is to make sure your database follows these simple conventions:
 2. Primary Keys should be either Integer, Long or String fields.
 </p>
 ### [[Prepare xml generation file|Prepare XML Generation Control File]] 
+The XML generation definition file tells the code generator which tables it should generate ORM classes for.  
+
+A sample file can be found here:
+[Sample XML for C# generation](https://github.com/christoforosl/codegen-lib/blob/master/org.codegen.libs/ModelLibCSharpGeneratedCode/CSharpModelGenerator.xml)
+
+The XSD file is at this URL: 
+https://raw.githubusercontent.com/christoforosl/codegen-lib/master/org.codegen.libs/org.codegen.lib/classGenerator.4.xsd
+
 ### [[Run code generation]]
 ### Run unit Tests
