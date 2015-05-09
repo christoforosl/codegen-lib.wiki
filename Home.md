@@ -7,6 +7,6 @@ Your database tables should follow the following conventions:
 <p>
 2. Primary Keys should be either Integer, Long or String fields.
 </p>
-### [[Prepare xml generation file|Prepare xml generation file]] 
+### [[Prepare xml generation file|Prepare XML Generation Control File]] 
 ### [[Run code generation]]
 ### Run unit Tests
