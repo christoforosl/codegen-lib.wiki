@@ -23,6 +23,10 @@ After Generation of ORM Classes, the Code Generator informs you of the New Files
 ![](https://github.com/christoforosl/codegen-lib/wiki/gene2.PNG)
 
 1. Run unit Tests:
-The next step is to run the unit tests generated and confirm that the generated ORM classes can load and save data from the database <br>
+The next step is to run the unit tests generated and confirm that the generated ORM classes can load and save data from the database.<br>
+The Code Generator generates one Test Class for each table that is generated.  The Test class name has the prefix "TestLoadAndSave[Table Name]".  Below image shows the generated classes and the unit test results run. 
+ 
 ![](https://github.com/christoforosl/codegen-lib/wiki/unitTests.png)
+
+Note that for tables without data, the tests are marked as Inconclusive as shown above for table "employeetype" ( Test Class TestLoadAndSaveEmployeeType )
 
