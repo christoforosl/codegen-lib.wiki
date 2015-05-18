@@ -19,8 +19,8 @@ This file tells the code generator for which tables in the database it should ge
 The **[Nuget package of the solution](https://www.nuget.org/packages/CodeGen.Model.Library/)** installs the Code Generation EXE file in the tools folder. Alternatively you can download the executable file from the releases folder of this Github project. 
 To run code Generation you simply run the exe codeGenWin4.exe. At the system windowm click **"Select"** button and then select your XML Generation Control File you created.  Then click button **"Generate"**
 ![](https://github.com/christoforosl/codegen-lib/wiki/gene1.PNG).
-After Generation of ORM Classes, the Code Generator presents 
+After Generation of ORM Classes, the Code Generator informs you of the New Files Generated,Modified Files, and presents a confirmation message like below:
 ![](https://github.com/christoforosl/codegen-lib/wiki/gene2.PNG)
 
 1. Run unit Tests
-
+The next step is to run the unit tests generated and confirm that the generated ORM classes can load and save data from the database 
