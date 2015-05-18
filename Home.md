@@ -24,5 +24,5 @@ After Generation of ORM Classes, the Code Generator informs you of the New Files
 
 1. Run unit Tests:
 The next step is to run the unit tests generated and confirm that the generated ORM classes can load and save data from the database <br>
-![](https://github.com/christoforosl/codegen-lib/wiki/unitTEsts.png)
+![](https://github.com/christoforosl/codegen-lib/wiki/unitTests.png)
 
