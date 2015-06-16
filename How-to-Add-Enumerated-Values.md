@@ -20,7 +20,7 @@ public enum enumProjectStatus {
    3. This will result in this property generated:
 ```
 public virtual EnumProjectType? PrProjectTypeId {
-        get {
+    get {
 		return (EnumProjectType?)_ProjectTypeId;
 	}
 	set {
