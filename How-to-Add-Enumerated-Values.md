@@ -20,8 +20,8 @@ Sometimes fields that return Integer or Long need to use enumerated values.  Tak
     
    3. This will result in this property generated:
     
-   Note that this._ProjectTypeId field is defined as per original database datatype, ie System.int64
-    
+   Note that this._ProjectTypeId field is defined as per original database datatype, ie System.Int64?
+       
     ```c#
     public virtual EnumProjectType? PrProjectTypeId {
         get {
