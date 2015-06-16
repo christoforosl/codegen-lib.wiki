@@ -17,7 +17,7 @@ Sometimes fields that return Integer or Long need to use enumerated values.  Tak
     </enumerationFields>
     ```
    3. This will result in this property generated:
-    ```
+    ```javascript
     public virtual EnumProjectType? PrProjectTypeId {
         get {
 		return (EnumProjectType?)_ProjectTypeId;
