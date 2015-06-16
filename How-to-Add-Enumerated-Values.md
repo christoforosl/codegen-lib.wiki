@@ -7,6 +7,7 @@ Sometimes fields that return Integer or Long need to use enumerated values.  Tak
         INTERNAL=1, EXTERNAL, OUTSOURCED
     }
     ```
+    
    2. In the Generator XML add the following tag just before the <tables> attribute:
     ```xml
     <enumerationFields>
