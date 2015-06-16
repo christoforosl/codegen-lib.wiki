@@ -28,3 +28,7 @@ The Code Generator generates one Test Class for each table that is generated.  T
  ![](https://github.com/christoforosl/codegen-lib/wiki/unitTests.png)<br />
 Note that for tables without data, the tests are marked as Inconclusive as shown above for table "employeetype" ( Test Class TestLoadAndSaveEmployeeType )
 
+
+***
+Miscalleneous Features
+    1. [[Wiki Page Name]]
