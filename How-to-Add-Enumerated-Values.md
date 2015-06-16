@@ -2,7 +2,7 @@
 Sometimes fields that return Integer or Long need to use enumerated values.  Take for example a projectTypeId field in a table called project.  You could create a table called projectTypes with projectTypeId field referenced by project.projectTypeId field.  To specify this as an enumerated property:
 
    1. Create an Enumeration in VB/C# with values from projectTypes table.  For Example: <br/>
-    ```
+    ```c#
     public enum EnumProjectType {
         INTERNAL=1, EXTERNAL, OUTSOURCED
     }
@@ -17,7 +17,8 @@ Sometimes fields that return Integer or Long need to use enumerated values.  Tak
     <!-- Add other enumarationField tags here -->
     </enumerationFields>
     ```
-   3. This will result in this property generated:
+    
+    3. This will result in this property generated:
     ```c#
     public virtual EnumProjectType? PrProjectTypeId {
         get {
@@ -32,6 +33,6 @@ Sometimes fields that return Integer or Long need to use enumerated values.  Tak
 			this._ProjectTypeId = (System.Int64?)value;
 
 		}
-	}        
-    }
+	 }        
+     }
     ```
