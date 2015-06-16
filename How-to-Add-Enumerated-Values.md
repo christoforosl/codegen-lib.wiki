@@ -7,7 +7,6 @@ public enum EnumProjectType {
     INTERNAL=1, EXTERNAL, OUTSOURCED
 }
 ```
-
    2. In the Generator XML add the following tag just before the <tables> attribute:
 ```
 <enumerationFields>
@@ -17,7 +16,6 @@ public enum EnumProjectType {
     <!-- Add other enumarationField tags here -->
 </enumerationFields>
 ```
-
    3. This will result in this property generated:
 ```
 public virtual EnumProjectType? PrProjectTypeId {
