@@ -8,7 +8,7 @@ Sometimes fields that return Integer or Long need to use enumerated values.  Tak
     }
     ```
    2. In the Generator XML add the following tag just before the <tables> attribute:
-    ```
+    ```xml
     <enumerationFields>
         <enumarationField tableName="project" 
                       fieldName="projectTypeId" 
@@ -17,7 +17,7 @@ Sometimes fields that return Integer or Long need to use enumerated values.  Tak
     </enumerationFields>
     ```
    3. This will result in this property generated:
-    ```javascript
+    ```c#
     public virtual EnumProjectType? PrProjectTypeId {
         get {
 		return (EnumProjectType?)_ProjectTypeId;
